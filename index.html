@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPU Study Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-mark">IP</div>
+      <div><h1>IPU Study Hub</h1><span>Notes &amp; material, sorted by course</span></div>
+    </div>
+    <div style="display:flex; align-items:center; gap:12px;">
+      <div id="statusPill" class="status-pill bad"><span class="status-dot"></span> Not connected</div>
+      <nav>
+        <button id="navHome" class="active">Home</button>
+        <button id="navAdmin">Admin</button>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="wrap"><div id="app"></div></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
